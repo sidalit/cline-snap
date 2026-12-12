@@ -1,6 +1,6 @@
 name: cline
 base: core26
-version: '3.0.74'
+version: '3.0.76'
 title: Cline
 icon: snap/gui/cline.png
 summary: Autonomous coding agent for your terminal
