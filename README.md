@@ -14,7 +14,7 @@
 
 [Getting Started](#getting-started) · [Configure](#configure) · [Limitations](#limitations) · [Build](#build) · [Support](#support) · [License](#license)
 
-Unofficial snap packaging for the [Cline CLI](https://github.com/cline/cline), an AI coding agent that edits files and runs commands in your projects.
+Unofficial snap packaging for [Cline](https://github.com/cline/cline), an AI coding agent for the terminal that edits files and runs commands in your projects.
 
 </div>
 
