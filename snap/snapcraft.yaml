@@ -6,35 +6,41 @@ icon: snap/gui/cline.png
 summary: Autonomous coding agent for your terminal
 description: |
   Cline is an AI coding agent. It reads your project, edits files and runs
-  shell commands to complete a task, either in an interactive terminal UI
-  or headless for scripts and CI. It works with Cline accounts, ChatGPT
-  subscriptions and API keys for Anthropic, OpenAI, Google Gemini,
-  OpenRouter, AWS Bedrock, GCP Vertex, Groq and any OpenAI-compatible
-  endpoint, and supports MCP servers, plan/act modes and checkpoints.
+  shell commands to complete a task, either in an interactive terminal UI or
+  headless for scripts and CI. It supports MCP servers, plan and act modes,
+  and checkpoints.
 
-  **Examples**
+  **Requirements**
+
+  You need a Cline account, a ChatGPT subscription or an API key for
+  Anthropic, OpenAI, Google Gemini, OpenRouter, AWS Bedrock, GCP Vertex, Groq
+  or any OpenAI-compatible endpoint.
+
+  **Getting started**
+
+  Sign in once, then start Cline in your project:
 
      cline auth
      cd ~/my-project
      cline
+
+  You can also give it a task directly:
+
      cline "Explain what this repository does"
      cline --auto-approve false "Fix the failing tests"
      git diff | cline "Review these changes"
 
+  **Settings**
+
+  Settings, credentials and sessions are stored in ~/snap/cline/common/cline.
+
   **Access**
 
-  The agent works on projects in your home folder (except hidden folders
-  directly under it). For /media and /mnt, run:
-
-     sudo snap connect cline:removable-media
-
-  Commands the agent runs stay inside the snap. They can use bash, the
-  core utilities, git, ripgrep, curl, jq, patch, file, tree, zip, unzip
-  and xz. Toolchains installed on your system, such as node, npm, python,
-  go, cargo, make or docker, are not available to the agent.
-
-  Settings, credentials and sessions are stored in
-  ~/snap/cline/common/cline. Updates come from the Snap Store.
+  The agent works on projects in your home directory, except hidden folders
+  directly under it. The commands it runs can use bash, the core utilities,
+  git, ripgrep, curl, jq, patch, file, tree, zip, unzip and xz. Toolchains
+  installed on your system, such as node, npm, python, go, cargo, make or
+  docker, are not available to it.
 license: Apache-2.0
 grade: stable
 confinement: strict
